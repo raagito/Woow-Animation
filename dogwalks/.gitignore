@@ -1,0 +1,11 @@
+# Blender backups
+*.blend1
+*.blend2
+
+# Renders finales (fuera del repo o LFS)
+videos/*/exports/
+
+# OS
+desktop.ini
+.DS_Store
+Thumbs.db
